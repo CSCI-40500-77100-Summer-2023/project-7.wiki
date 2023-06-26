@@ -33,14 +33,12 @@ She leaves her office to go double check the inventory for the missing LED light
 3. As an associate, I want to be able to mark items I do not find as missing to notify the manager. 
 
 ## Scenario 3
-Steven has a busy day ahead of him. According to the inventory management app, he has 20 orders to pack and prepare for shipment today. Steven needs to plan the order in which he should pack them based on their scheduled pickup times. He uses the sorting function in the app to arrange the orders by pickup time. This feature simplifies his job, allowing him to start working on the orders quickly.
 
-As Steven begins working on the first order, he realizes that each order contains a different type of product. Since multiple people work in the warehouse and store products in different sections, he is unsure of the exact locations. To find a specific product, Steven uses the search function in the inventory management app. Once he locates the product in the app, he retrieves all the relevant information, including its location in the warehouse. This feature simplifies the process and saves time when locating products within the warehouse. Now, Steven can quickly find the products and assemble the orders with ease.
 
 ### User Stories
-1. As a warehouse worker, I appreciate the ability to sort orders based on pickup time, which allows me to prioritize which orders I should pack first.
-2. As a warehouse worker, I need to be able to scan products quickly and easily using a single application with just one or two gestures.
-3. As a warehouse worker, I need to be able to see the orders and locate the products in the warehouse all in one application for ease of use.
+1.
+2.
+3.
 
 ## Scenario 4
 
