@@ -31,7 +31,7 @@ Later on, when he is about to load the pallets onto the truck to be taken back, 
 3.
 
 ## Scenario 3
-
+Steven has a busy day ahead of him. According to the inventory management app, he has 20 orders today to pack and get ready for shipment. Steven has to plan out which orders he should pack first based on which are going out first that day, Steven uses the sort function in the app to sort by pick up time. This feature easily Each order contains a different type of product. He uses the inventory management app to search each product and its location in the warehouse. 
 
 ### User Stories
 1. 
