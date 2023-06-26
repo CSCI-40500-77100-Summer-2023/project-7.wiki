@@ -13,9 +13,9 @@ Now Steven has to find a new area for the 10 pallets. He finds a new section for
 
 
 ### User Stories
-1. As an inventory worker, if an item is movable I want to be able to seamlessly move items to different locations. 
-2. As an inventory worker, I want quick summaries of an item’s information to confirm accuracy of documentation and catch any discrepancies. 
-3. As a warehouse manager, I want to be able to tag items in the warehouse as “Not Moveable” and “Movable”, to inform workers what items can be moved.
+1. As a warehouse worker, I want to be able to seamlessly move items to different locations. 
+2. As a warehouse worker, I want quick summaries of an item’s information to confirm accuracy of documentation and catch any discrepancies. 
+3. As a warehouse manager, I want to be able to tag items in the inventory with different attributes such as “Not Moveable” and “Movable”. 
 
 ## Scenario 2
 Steven just heard from the company’s supplier that they accidentally sent the wrong shipment to them. It was actually intended for another organization in the area, and the shipping company accidentally mixed up where each delivery was supposed to go. Steven now needs to undo the processing of the five pallets he scanned with the app.
@@ -26,9 +26,9 @@ Later on, when he is about to load the pallets onto the truck to be taken back, 
 
 
 ### User Stories
-1. As an inventory user, I want to be able to remove items from inventory. 
-2. 
-3.
+1. As a warehouse worker, I want to be able to remove items from inventory. 
+2. As an warehouse manager, I want actions by workers to be documented with reasons and justifications. 
+3. As a warehouse worker, I want to be able to scan items and see important information about them. 
 
 ## Scenario 3
 Steven has a busy day ahead of him. According to the inventory management app, he has 20 orders to pack and prepare for shipment today. Steven needs to plan the order in which he should pack them based on their scheduled pickup times. He uses the sorting function in the app to arrange the orders by pickup time. This feature simplifies his job, allowing him to start working on the orders quickly.
