@@ -5,7 +5,7 @@ Steven is also one of the leaders in worker safety training where he teaches new
 Steven is comfortable using inventory software, and other technological systems and applications. One of his main complaints about the company’s current inventory software is that it is too complex and time consuming. He argues the excess time the workers are spending documenting the inventory prevents them from completing other on-site responsibilities. He appreciates our application’s simple interface that allows him and his team to work faster and be more productive. 
 
 ## Scenario 1
-Steven is expecting a large shipment to be dropped off today. Before the arrivement of the shipment, Steven and his team have to prepare the area where they will unload the shipment. The storage section closest to the drop-off area has an older shipment that has to be moved to another location. 
+Steven is expecting a large shipment to be dropped off today. Before the shipment arrives, Steven and his team have to prepare the area where they will unload the shipment. The storage section closest to the drop-off area has an older shipment that has to be moved to another location. 
 
 Steven logins to the application on the company provided smartphone, and scans the area he wants to clear. With the barcode of the area, the app returns some information on the merchandise there, including the total number of pallets currently stored there, the date it arrived and the date it is going to be shipped out. Steven confirms there are 10 pallets in the area as the app details. He checks if the items can be moved, the items are labeled “Moveable”, meaning he can move them. 
 
@@ -26,8 +26,8 @@ Later on, when he is about to load the pallets onto the truck to be taken back, 
 
 
 ### User Stories
-1. 
-2.
+1. As an inventory user, I want to be able to remove items from inventory. 
+2. 
 3.
 
 ## Scenario 3
@@ -40,10 +40,3 @@ As Steven begins working on the first order, he realizes that each order contain
 2. As a warehouse worker, I need to be able to scan products quickly and easily using a single application with just one or two gestures.
 3. As a warehouse worker, I need to be able to see the orders and locate the products in the warehouse all in one application for ease of use.
 
-## Scenario 4
-
-
-### User Stories
-1. 
-2.
-3.
