@@ -18,6 +18,11 @@ Now Steven has to find a new area for the 10 pallets. He finds a new section for
 3. As a warehouse manager, I want to be able to tag items in the warehouse as “Not Moveable” and “Movable”, to inform workers what items can be moved.
 
 ## Scenario 2
+Steven just heard from the company’s supplier that they accidentally sent the wrong shipment to them. It was actually intended for another organization in the area, and the shipping company accidentally mixed up where each delivery was supposed to go. Steven now needs to undo the processing of the five pallets he scanned with the app.
+
+Steven uses the Inventory functionality of the app on his work phone, and sorts items by most recently scanned. He isolates the affected pallets, and selects all of them. Steven clicks the Remove button. He is then prompted to provide a reason for the items being removed from the inventory, and selects “Sent By Mistake”.
+
+Later on, when he is about to load the pallets onto the truck to be taken back, Steven wants to verify that he properly removed all of the items and that he isn’t sending any pallets besides those that were mistakenly sent to him. He uses the scanner in the app to scan the barcodes on each pallet. They all say they have been removed from the inventory with the reason being “Sent By Mistake”. Thus, Steven is able to send them back knowing he is only forfeiting the pallets sent to him in error.
 
 
 ### User Stories
