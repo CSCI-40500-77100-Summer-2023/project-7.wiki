@@ -10,12 +10,14 @@ Emma finds the inventory management app to be a perfect solution for her needs. 
 
 
 ## Scenario 1
+Emma, an inventory manager, starts off her day in her office. Using a web browser she logins into the inventory application on the company computer. Using her manager credentials she gets access to some features entry-level associates do not get access to. She reviews her notifications. Since she is a manager, the app notifies her about any issues that may exist. She is notified that LED light bulbs were marked as missing by some associate. 
 
+She leaves her office to go double check the inventory for the missing LED light bulbs. Sometimes associates mark items as missing incorrectly after looking in the wrong location. When she arrives at the inventory she logs into the inventory app again, this time on her phone. She gets the missing item's location and heads to it. According to the app the LED light bulbs are stored in location B102. When she arrives at location B102 the items are not there. Instead, there are 10 units of halogen lamps. She scans the halogen lamps and skims the item’s “Recent Activity”. She finds the items were recently moved to this location yesterday at 4pm. The action was done by employee Christopher. She contacts Christopher, who clarifies he moved the LED lights to a different location to make space for the halogen lamps. He moved the LED light bulbs but forgot to scan its new location. He locates the LED light bulbs and scans its new location. Emma has resolved the issue of the misplaced LED light bulbs using item’s “Recent Activity” log. 
 
-### User Stories
-1. 
-2.
-3.
+### User Stories 
+1. As an inventory manager, I want to be able to access the inventory application from my laptop and phone.
+2. As an inventory manager, I want access to an item's recent activity log to better solve any issues that may arise with missing or misplaced items. 
+3. As an associate, I want to be able to mark items I do not find as missing to notify the manager. 
 
 ## Scenario 2
 
