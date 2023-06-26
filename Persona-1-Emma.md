@@ -10,7 +10,15 @@ Emma finds the inventory management app to be a perfect solution for her needs. 
 
 
 ## Scenario 1
+Emma, an inventory manager at a lighting products company, begins her busy Monday morning by reviewing the status of the inventory. She opens the inventory management app on her phone and carefully checks the stock levels of various products, paying close attention to those that are running low.
 
+Emma quickly identifies that the supply of LED light bulbs is dwindling. With a simple search in the app, she locates the item in the inventory and finds the current stock level. The app promptly notifies Emma that it is approaching the minimum threshold she set. This proactive alert prevents potential stockouts and ensures that customer demands can be met on time.
+
+Recognizing the urgency of the situation, Emma informs the management about the low stock of LED light bulbs, prompting them to place an order for more. Additionally, she utilizes the user access control feature in the app to limit modifications to the inventory. Emma adjusts the access permissions for entry-level associates, ensuring that only authorized personnel can make changes, particularly for the pending orders that involve the LED light bulbs.
+
+As the day nears its end, Emma receives an email notification from the app, informing her that another team member has uploaded new items to the inventory. She appreciates the collaborative nature of the app, which facilitates the seamless sharing of inventory updates across the organization. Emma grabs her tablet, opens the app, and meticulously reviews the newly added products, ensuring their accurate categorization and proper placement within the inventory.
+
+As Emma wraps up her workday, she reflects on how the inventory management app has significantly enhanced her efficiency and productivity while reducing the likelihood of errors. She appreciates the app's ability to streamline inventory-related tasks, ultimately leading to improved inventory control and a smoother workflow.
 
 ### User Stories 
 1.
