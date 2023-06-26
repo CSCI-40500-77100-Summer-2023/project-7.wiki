@@ -31,19 +31,3 @@ She leaves her office to go double check the inventory for the missing LED light
 1. As an inventory manager, I want to be able to access the inventory application from my laptop and phone.
 2. As an inventory manager, I want access to an item's recent activity log to better solve any issues that may arise with missing or misplaced items. 
 3. As an associate, I want to be able to mark items I do not find as missing to notify the manager. 
-
-## Scenario 3
-
-
-### User Stories
-1.
-2.
-3.
-
-## Scenario 4
-
-
-### User Stories
-1. 
-2.
-3.
