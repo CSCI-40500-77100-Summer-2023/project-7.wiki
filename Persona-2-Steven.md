@@ -13,7 +13,7 @@ Now Steven has to find a new area for the 10 pallets. He finds a new section for
 
 
 ### User Stories
-1. As a warehouse worker, I want to be able to seamlessly move items to different locations, and update their new locations on the app.
+1. As a warehouse worker, I want to be able to seamlessly move items to different locations, and update their new locations on the app quickly.
 2. As a warehouse worker, I want quick summaries of an item’s information to confirm accuracy of documentation and catch any discrepancies. 
 3. As a warehouse manager, I want to be able to tag items in the inventory with different attributes such as “Not Movable” and “Movable”. 
 
