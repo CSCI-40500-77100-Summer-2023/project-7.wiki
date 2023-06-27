@@ -15,7 +15,7 @@ Now Steven has to find a new area for the 10 pallets. He finds a new section for
 ### User Stories
 1. As a warehouse worker, I want to be able to seamlessly move items to different locations. 
 2. As a warehouse worker, I want quick summaries of an item’s information to confirm accuracy of documentation and catch any discrepancies. 
-3. As a warehouse manager, I want to be able to tag items in the inventory with different attributes such as “Not Moveable” and “Movable”. 
+3. As a warehouse manager, I want to be able to tag items in the inventory with different attributes such as “Not Movable” and “Movable”. 
 
 ## Scenario 2
 Steven just heard from the company’s supplier that they accidentally sent the wrong shipment to them. It was actually intended for another organization in the area, and the shipping company accidentally mixed up where each delivery was supposed to go. Steven now needs to undo the processing of the five pallets he scanned with the app.
